@@ -8,7 +8,7 @@ Three models involved:
 * Hall
 * Message
 
-the `User` model contained one field `username` and the authentication through the Session controller used the username as the `session` token, it worked as a login and usage way, but, of course this is to dump if ever used in the wild. eh ?
+the `User` model contained one field `username` and the authentication through the Session controller used the username as the `session` token, it worked as a login mechanism, of course this is too dump if ever used in the wild. eh ?
 
 the `Hall` acted as a chatroom.
 
